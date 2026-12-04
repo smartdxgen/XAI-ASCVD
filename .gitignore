@@ -1,0 +1,19 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.env
+.DS_Store
+Thumbs.db
+
+# Cohort inputs and generated analysis artifacts
+/data/
+/results/
+/smoke_results/
+/catboost_info/
+*.csv
+*.tsv
+*.parquet
+*.pkl
+*.joblib
